@@ -1,0 +1,6 @@
+{
+  "name": "Coffer",
+  "description": "Private, editorial personal finance vault with INR default, safe-to-spend allowance, no-spend streak heatmap, subscription radar, splits & IOUs, receipt photos, forecast insights, and built-in calculator keypad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
